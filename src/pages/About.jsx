@@ -42,14 +42,6 @@ export default function About() {
               About
             </a>
           </li>
-          <li>
-            <a
-              href="https://dragonogs.github.io/photography/contact"
-              className="nav-link "
-            >
-              Contact
-            </a>
-          </li>
         </ul>
       </div>
       <main className="main-content">
@@ -69,14 +61,6 @@ export default function About() {
                 className="nav-link-active serif"
               >
                 About
-              </a>
-            </li>
-            <li>
-              <a
-                href="https://dragonogs.github.io/photography/contact"
-                className="nav-link serif"
-              >
-                Contact
               </a>
             </li>
           </ul>
