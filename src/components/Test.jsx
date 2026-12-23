@@ -1,9 +1,11 @@
-import React from 'react'
+import PropTypes from 'prop-types'
 
-export default function Test({isModalOpen, setIsModalOpen, imgUrl}) {
-    const openModal = () => {
-        setIsModalOpen(true);
-    };
+Test.propTypes = {
+    setIsModalOpen: PropTypes.func.isRequired,
+    imgUrl: PropTypes.string,
+};
+
+export default function Test({setIsModalOpen, imgUrl}) {
    
     const closeModal = () => {
         setIsModalOpen(false);

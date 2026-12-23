@@ -1,4 +1,3 @@
-import React from "react";
 import { useState } from "react";
 import Modal from "../components/Modal";
 import GalleryItem from "../components/GalleryItem";

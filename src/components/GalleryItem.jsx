@@ -1,4 +1,11 @@
-import React, { useEffect, useState } from "react";
+import { useEffect, useState } from "react";
+import PropTypes from "prop-types";
+
+GalleryItem.propTypes = {
+  url: PropTypes.string.isRequired,
+  setImgUrl: PropTypes.func.isRequired,
+  setIsModalOpen: PropTypes.func.isRequired,
+};
 
 export default function GalleryItem({ url, setImgUrl, setIsModalOpen }) {
   const [dimensions, setDimensions] = useState({ width: 0, height: 0 });

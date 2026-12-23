@@ -1,4 +1,3 @@
-import React from 'react'
 import {
     BrowserRouter as Router,
     Routes,
@@ -12,9 +11,9 @@ export default function RouteLogic() {
   return (
     <Router>
         <Routes>
-            <Route path="/"><Gallery /></Route>
-            <Route path="/about"><About /></Route>
-            <Route><NotFound/></Route>
+            <Route path="/" element={<Gallery />} />
+            <Route path="/about" element={<About />} />
+            <Route path="*" element={<NotFound />} />
         </Routes>
     </Router>
   )
